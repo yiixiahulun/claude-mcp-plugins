@@ -1,0 +1,11 @@
+{
+  "name": "claude-mcp-context7",
+  "version": "1.0.0",
+  "description": "Context7 文档查询 MCP 服务器 - 提供实时文档检索能力",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["mcp", "context7", "documentation", "search"]
+}
