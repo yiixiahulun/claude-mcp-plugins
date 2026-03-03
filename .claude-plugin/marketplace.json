@@ -2,7 +2,7 @@
   "name": "my-mcp-plugins",
   "version": "1.0.0",
   "description": "本地 MCP 插件市场 - 包含原子插件和组合插件",
-  "author": {
+  "owner": {
     "name": "Your Name",
     "email": "your.email@example.com"
   },
@@ -11,90 +11,127 @@
       "name": "claude-mcp-context7",
       "version": "1.0.0",
       "description": "Context7 文档查询 MCP 服务器",
-      "path": "./plugins/claude-mcp-context7"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-mcp-context7"
+      }
     },
     {
       "name": "claude-mcp-excel",
       "version": "1.0.0",
       "description": "Excel 自动化 MCP 服务器",
-      "path": "./plugins/claude-mcp-excel"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-mcp-excel"
+      }
     },
     {
       "name": "claude-mcp-word",
       "version": "1.0.0",
       "description": "Word 文档处理 MCP 服务器",
-      "path": "./plugins/claude-mcp-word"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-mcp-word"
+      }
     },
     {
       "name": "claude-mcp-codex",
       "version": "1.0.0",
       "description": "Codex 代码执行 MCP 服务器",
-      "path": "./plugins/claude-mcp-codex"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-mcp-codex"
+      }
     },
     {
       "name": "claude-mcp-blender",
       "version": "1.0.0",
       "description": "Blender 3D 建模 MCP 服务器",
-      "path": "./plugins/claude-mcp-blender"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-mcp-blender"
+      }
     },
     {
       "name": "claude-mcp-drawio",
       "version": "1.0.0",
       "description": "Draw.io 图表绘制 MCP 服务器",
-      "path": "./plugins/claude-mcp-drawio"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-mcp-drawio"
+      }
     },
     {
       "name": "claude-mcp-chrome-devtools",
       "version": "1.0.0",
       "description": "Chrome 开发者工具 MCP 服务器",
-      "path": "./plugins/claude-mcp-chrome-devtools"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-mcp-chrome-devtools"
+      }
     },
     {
       "name": "claude-mcp-notebooklm",
       "version": "1.0.0",
       "description": "NotebookLM 研究助手 MCP 服务器",
-      "path": "./plugins/claude-mcp-notebooklm"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-mcp-notebooklm"
+      }
     },
     {
       "name": "claude-mcp-sequential-thinking",
       "version": "1.0.0",
       "description": "顺序思维推理 MCP 服务器",
-      "path": "./plugins/claude-mcp-sequential-thinking"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-mcp-sequential-thinking"
+      }
     },
     {
       "name": "claude-office-suite",
       "version": "1.0.0",
       "description": "办公套件组合 - Excel + Word",
-      "path": "./plugins/claude-office-suite",
-      "type": "combo"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-office-suite"
+      }
     },
     {
       "name": "claude-dev-essentials",
       "version": "1.0.0",
       "description": "开发必备工具包 - Context7 + Codex + Sequential Thinking",
-      "path": "./plugins/claude-dev-essentials",
-      "type": "combo"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-dev-essentials"
+      }
     },
     {
       "name": "claude-web-dev-kit",
       "version": "1.0.0",
       "description": "Web 开发工具包 - Chrome DevTools + Codex",
-      "path": "./plugins/claude-web-dev-kit",
-      "type": "combo"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-web-dev-kit"
+      }
     },
     {
       "name": "claude-creative-suite",
       "version": "1.0.0",
       "description": "创意套件 - Blender + Draw.io",
-      "path": "./plugins/claude-creative-suite",
-      "type": "combo"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-creative-suite"
+      }
     },
     {
       "name": "claude-ai-research-kit",
       "version": "1.0.0",
       "description": "AI 研究工具包 - NotebookLM + Context7 + Sequential Thinking",
-      "path": "./plugins/claude-ai-research-kit",
-      "type": "combo"
+      "source": {
+        "type": "local",
+        "path": "./plugins/claude-ai-research-kit"
+      }
     }
   ]
 }
