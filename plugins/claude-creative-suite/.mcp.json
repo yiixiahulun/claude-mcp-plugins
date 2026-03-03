@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "blender": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@blender/mcp-server"],
+      "env": {
+        "BLENDER_PATH": "${BLENDER_PATH}"
+      }
+    }
+,
+    "drawio": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@drawio/mcp-server"],
+      "env": {
+        "DRAWIO_CONFIG": "${DRAWIO_CONFIG}"
+      }
+    }
+
+  }
+}

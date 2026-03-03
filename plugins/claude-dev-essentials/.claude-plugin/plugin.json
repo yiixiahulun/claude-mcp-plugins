@@ -1,0 +1,11 @@
+{
+  "name": "claude-dev-essentials",
+  "version": "1.0.0",
+  "description": "开发必备工具包",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["mcp", "combo", "dev-essentials"]
+}

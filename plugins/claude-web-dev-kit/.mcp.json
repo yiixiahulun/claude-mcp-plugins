@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@chrome/devtools-mcp-server"],
+      "env": {
+        "CHROME_PATH": "${CHROME_PATH}"
+      }
+    }
+,
+    "codex": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@codex/mcp-server"],
+      "env": {
+        "CODEX_API_KEY": "${CODEX_API_KEY}"
+      }
+    }
+
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "context7": {
+      "type": "http",
+      "url": "https://api.context7.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CONTEXT7_API_KEY}"
+      }
+    }
+,
+    "codex": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@codex/mcp-server"],
+      "env": {
+        "CODEX_API_KEY": "${CODEX_API_KEY}"
+      }
+    }
+,
+    "sequential-thinking": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@sequential-thinking/mcp-server"],
+      "env": {
+        "ST_CONFIG": "${ST_CONFIG}"
+      }
+    }
+
+  }
+}
