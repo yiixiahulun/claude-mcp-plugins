@@ -1,0 +1,11 @@
+{
+  "name": "claude-mcp-excel",
+  "version": "1.0.0",
+  "description": "Excel 自动化 MCP 服务器",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["mcp", "excel"]
+}

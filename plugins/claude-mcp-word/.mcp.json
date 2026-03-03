@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "word": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@microsoft/word-mcp-server"],
+      "env": {
+        "WORD_CONFIG": "${WORD_CONFIG}"
+      }
+    }
+  }
+}

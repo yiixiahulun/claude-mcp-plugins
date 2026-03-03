@@ -1,0 +1,11 @@
+{
+  "name": "claude-mcp-drawio",
+  "version": "1.0.0",
+  "description": "Draw.io 图表绘制 MCP 服务器",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["mcp", "drawio"]
+}

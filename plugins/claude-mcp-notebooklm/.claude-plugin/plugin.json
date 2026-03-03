@@ -1,0 +1,11 @@
+{
+  "name": "claude-mcp-notebooklm",
+  "version": "1.0.0",
+  "description": "NotebookLM 研究助手 MCP 服务器",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["mcp", "notebooklm"]
+}

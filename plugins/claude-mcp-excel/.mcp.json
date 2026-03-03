@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "excel": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@microsoft/excel-mcp-server"],
+      "env": {
+        "EXCEL_CONFIG": "${EXCEL_CONFIG}"
+      }
+    }
+  }
+}

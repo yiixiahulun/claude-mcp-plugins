@@ -1,0 +1,11 @@
+{
+  "name": "claude-mcp-chrome-devtools",
+  "version": "1.0.0",
+  "description": "Chrome 开发者工具 MCP 服务器",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["mcp", "chrome-devtools"]
+}

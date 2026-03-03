@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "codex": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@codex/mcp-server"],
+      "env": {
+        "CODEX_API_KEY": "${CODEX_API_KEY}"
+      }
+    }
+  }
+}

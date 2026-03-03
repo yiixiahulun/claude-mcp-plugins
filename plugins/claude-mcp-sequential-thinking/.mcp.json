@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sequential-thinking": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@sequential-thinking/mcp-server"],
+      "env": {
+        "ST_CONFIG": "${ST_CONFIG}"
+      }
+    }
+  }
+}

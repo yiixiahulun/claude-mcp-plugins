@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "notebooklm": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@notebooklm/mcp-server"],
+      "env": {
+        "NOTEBOOKLM_API_KEY": "${NOTEBOOKLM_API_KEY}"
+      }
+    }
+  }
+}

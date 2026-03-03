@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "blender": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@blender/mcp-server"],
+      "env": {
+        "BLENDER_PATH": "${BLENDER_PATH}"
+      }
+    }
+  }
+}
