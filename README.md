@@ -64,6 +64,72 @@
 - ✅ 场景化组合
 - ✅ 占位符配置模板
 
+## 使用场景
+
+### 办公自动化
+使用 `claude-office-suite` 处理 Excel 数据分析和 Word 文档生成。
+
+### 开发工作流
+使用 `claude-dev-essentials` 获取文档、执行代码和深度思考。
+
+### Web 开发
+使用 `claude-web-dev-kit` 进行浏览器调试和代码执行。
+
+### 创意设计
+使用 `claude-creative-suite` 进行 3D 建模和图表绘制。
+
+### AI 研究
+使用 `claude-ai-research-kit` 进行文献研究和知识整理。
+
+## 目录结构
+
+```
+claude-mcp-plugins/
+├── .claude-plugin/
+│   └── marketplace.json          # 市场配置文件
+├── plugins/                       # 插件目录
+│   ├── claude-mcp-context7/      # 原子插件
+│   ├── claude-mcp-excel/
+│   ├── claude-mcp-word/
+│   ├── ...
+│   ├── claude-office-suite/      # 组合插件
+│   ├── claude-dev-essentials/
+│   └── ...
+├── scripts/                       # 工具脚本
+│   ├── create-plugins.sh
+│   └── create-combo-plugins.sh
+├── docs/                          # 详细文档
+│   ├── USAGE.md
+│   └── PLUGIN-GUIDE.md
+├── README.md                      # 本文件
+├── CHANGELOG.md                   # 版本历史
+└── TESTING.md                     # 测试文档
+```
+
+## 环境变量配置
+
+部分插件需要配置环境变量，详见各插件的 README.md 文件。
+
+示例：
+```bash
+export CONTEXT7_API_KEY="your-api-key"
+export EXCEL_CONFIG_PATH="path/to/excel/config"
+```
+
+## 文档
+
+- [使用指南](./docs/USAGE.md) - 详细的使用说明
+- [插件指南](./docs/PLUGIN-GUIDE.md) - 每个插件的详细配置
+- [测试文档](./TESTING.md) - 测试步骤和验证方法
+
+## 贡献
+
+欢迎贡献新的插件或改进现有插件。
+
+## 许可证
+
+MIT License - 详见各插件的 LICENSE 文件
+
 ## 版本
 
 当前版本：v1.0.0
