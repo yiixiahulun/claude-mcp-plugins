@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "excel": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@microsoft/excel-mcp-server"],
+      "env": {
+        "EXCEL_CONFIG": "${EXCEL_CONFIG_PATH}"
+      }
+    },
+    "word": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@microsoft/word-mcp-server"],
+      "env": {
+        "WORD_CONFIG": "${WORD_CONFIG_PATH}"
+      }
+    }
+  }
+}

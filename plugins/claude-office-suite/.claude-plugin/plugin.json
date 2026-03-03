@@ -1,0 +1,11 @@
+{
+  "name": "claude-office-suite",
+  "version": "1.0.0",
+  "description": "办公套件组合 - 包含 Excel 和 Word MCP 服务器",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["mcp", "office", "excel", "word", "suite"]
+}
